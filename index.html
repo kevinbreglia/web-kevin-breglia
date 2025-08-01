@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!--Metadatos-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kevin Breglia">
+  <meta name="description" content="Portafolio de desarrollo web de Kevin Breglia">
+  <meta name="keywords" content="HTML, CSS, JavaScript, React">
+  <title>Kevin Breglia | Desarrolo Web Front-End</title>
+  <!--Boostrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!--iconos Bootstrap-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!--CSS-->
+  <link rel="stylesheet" href="style.css">
+  <!--fav icon-->
+  <link rel="icon" type="image/x-icon" href="images/logo port.png">
+  <!--google fonts-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playwrite+PT+Guides&family=Quicksand:wght@300..700&family=Rubik+Dirt&family=Share+Tech+Mono&family=Yuji+Boku&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+  <!--BARRA DE NAVEGACIÓN-->
+  <nav class="navbar navbar-expand-md navbar-light">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler"
+        aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbar-toggler">
+        <a class="navbar-brand" href="#">
+          <img src="images/logo port.png" width="50" alt="Logo de la página Web">
+        </a>
+        <ul class="navbar-nav d-flex justify-content-center align-items-center">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#sobre-mi">Sobre mi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#proyectos">Proyectos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#testimonios">Testimonios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!--Sección HERO (heroe)-->
+  <section id="hero" class="hero align-items-strech">
+    <div class="hero-principal d-flex flex-column justify-content-center align-items-center">
+      <img class="hero-imagen rounded-circle" src="images/KEV HERO.png" alt="">
+      <h1>Kevin Breglia</h1>
+      <h2>Fullstack developer | Game developer</h2>
+    </div>
+    <div class="hero-inferior">
+      <img class="hero-inferior-imagen img-fluid" src="images/laptop.svg"
+        alt="Monitor, laptop y logos de HTML, CSS, JavaScripy y REACT">
+    </div>
+  </section>
+
+  <!--Sección SOBRE MI-->
+  <section id="sobre-mi" class="sobre-mi seccion-oscura ">
+    <div class="contenedor">
+      <h2 class="seccion-titulo ">Acerca de mi</h2>
+      <p class="seccion-texto"> Comenzó con una búsqueda en Youtube... ¿Cómo aprender a programar? <br>
+        Hoy, graduado en la UTN - Universidad Tecnológica Nacional en 2024 y actualmente capacitándome como desarrollador de videojuegos en talento Tech. 
+        Desde el primer ''Hola mundo'' hasta ver mi trabajo plasmado en un sitio Web, siento la misma fascinación por darle vida a mis ideas y hacer realidad aquello que sólo se encuentra en mi imaginación.
+        <br>Hoy busco abrirme paso en el ámbito profesional, pero sin olvidar la fascinación que me llevó
+        a perseguir mis sueños. </p>
+    </div>
+  </section>
+
+  <!--Sección EXPERIENCIA-->
+  <section id="experiencia" class="experiencia seccion-clara">
+    <div class="container text-center">
+      <div class="row">
+        <div class="columna col-12 col-md-4">
+          <i class="bi bi-laptop"></i>
+          <p class="experiencia-titulo">Desarrollo Web</p>
+          <p>Algunas de las herramientas que aprendí a utilizar en mis años de formación y que he aplicado en diferentes proyectos.</p>
+          <div class="badges-contenedor">
+            <span class="badge text-bg-primary">HTML</span>
+            <span class="badge text-bg-primary">CSS</span>
+            <span class="badge text-bg-primary">JavaScript</span>
+            <span class="badge text-bg-primary">Node.js</span>
+            <span class="badge text-bg-primary">Mysql</span>
+            <span class="badge text-bg-primary">PhpMyAdmin</span>
+          </div>
+        </div>
+        <div class="columna col-12 col-md-4">
+          <i class="bi bi-laptop"></i>
+          <p class="experiencia-titulo">Desarrollo de videojuegos</p>
+          <p>Aún me encuentro en proceso de formación. Herramientas y conocimientos adquiridos.</p>
+          <div class="badges-contenedor">
+            <span class="badge text-bg-primary">Unity</span>
+            <span class="badge text-bg-primary">C#</span>
+            <span class="badge text-bg-primary">2D</span>
+            <span class="badge text-bg-primary">3D</span>
+          </div>
+        </div>
+        <div class="columna col-12 col-md-4">
+          <i class="bi bi-laptop"></i>
+          <p class="experiencia-titulo">Habilidades</p>
+          <p>Otras habilidades que fuí desarrollando.</p>
+          <div class="badges-contenedor">
+            <span class="badge text-bg-primary">Unity</span>
+            <span class="badge text-bg-primary">Aseprite</span>
+            <span class="badge text-bg-primary">Blender</span>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  
+
+  <!--Sección  MÁS PROYECTOS-->
+  <section id="proyectos" class="proyectos-recientes seccion-clara d-flex flex-column">
+    <h2 class="seccion-titulo texto-negro">Proyectos recientes</h2>
+   <!-- <h3 class="seccion-descripcion">Estos son algunos proyectos que he creado recientemente.</h3>-->
+
+    <!--Galeria de PROYECTOS-->
+    <div class="container text-center proyectos-contenedor">
+      <div class="row">
+
+         <!--Bomberguy-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/portada bomberguy.jpg" alt="Proyecto 1">
+            <div class="overlay">
+              <p>Bomberguy</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                  <a href="https://kevinbreglia.itch.io/bomberguy" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-play-circle"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--proyecto 1-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/proyecto1.jpg" alt="Proyecto 1">
+            <div class="overlay">
+              <p>Sistema de habilitación comercial</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                </a>
+                  <a href="https://www.freecodecamp.org/espanol" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-laptop"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+       
+
+        <!--proyecto 2-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/rockpaperscissor.jpg" alt="Piedra, papel o tijera">
+            <div class="overlay">
+              <p>Piedra, papel o tijera</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                <a href="https://github.com/kevinbreglia/Piedra-papel-tijera/blob/main/rock%2C%20paper%2C%20scisor.cpp" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--proyecto 3-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/ahorc.jpg" alt="Proyecto 1">
+            <div class="overlay">
+              <p>Proyecto 1</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.freecodecamp.org/espanol" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-laptop"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--proyecto 4-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/tateti.jpg" alt="Proyecto 1">
+            <div class="overlay">
+              <p>TA - TE - TI</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.freecodecamp.org/espanol" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-laptop"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--proyecto 5-->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="proyecto">
+            <img class="" src="images/proy boot.jpg" alt="Portafolio Bootstrap">
+            <div class="overlay">
+              <p>Portafolio</p>
+              <div class="iconos-contenedor justify-content-center align-items-center">
+                <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.freecodecamp.org/espanol" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-laptop"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+  
+
+    <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+      <button type="button" class="btn btn-info">
+        Ver más proyectos
+        <i class="bi bi-arrow-right-circle-fill"></i>
+      </button>
+
+    </a>
+
+  </section>
+
+  <!--Articulos-->
+
+  <section id="articulos" class="articulos justify-content-start">
+    <h2 class="seccion-titulo texto-negro">Artículos</h2>
+    <div class="card">
+      <div class="card-header">
+        Más recientes
+      </div>
+      <ul class="list-group list-group-flush">
+        <a href="https://kevinbreglia.itch.io/bomberguy" target="_blank" rel="noopener noreferrer">
+          <li class="list-group-item">
+            Bomberguy está disponible de forma gratuita en Itchio.com
+          </li>
+        </a>
+        <a href="https://kevinbreglia.itch.io/bomberguy" target="_blank" rel="noopener noreferrer">
+          <li class="list-group-item">
+            Podés jugarlo directamente desde la página sin descargarlo
+          </li>
+        </a>
+        <a href="https://kevinbreglia.itch.io/bomberguy" target="_blank" rel="noopener noreferrer">
+          <li class="list-group-item">
+            El juego es gratuito, pero las donaciones contribuyen al desarrollo continuo. 
+          </li>
+        </a>
+        <a href="https://www.freecodecamp.org/espanol/news/" target="_blank" rel="noopener noreferrer">
+          <li class="list-group-item">
+            Python cómo escribir en un archivo - abrir, leer, escribir y otras funciones de archivos explicadas
+          </li>
+        </a>
+        <a href="https://www.freecodecamp.org/espanol/news/" target="_blank" rel="noopener noreferrer">
+          <li class="list-group-item">
+            ¿Para qué se usa Python? 10+ usos del lenguaje de Programación
+          </li>
+        </a>
+
+
+      </ul>
+    </div>
+
+    <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+      <button type="button" class="btn btn-info">
+        Ver más artículos
+        <i class="bi bi-arrow-right-circle-fill"></i>
+      </button>
+
+    </a>
+
+  </section>
+
+  <!--Testimonios-->
+
+  <section id="testimonios" class="testimonios seccion-clara">
+    <h2 class="seccion-titulo">Testimonios</h2>
+    <h3 class="seccion-descripcion">Estos son los primeros testimonios de personas que me acompañaron a lo largo de mi formación.</h3>
+
+    <!--Carrusel-->
+
+    <div id="testimonios-carrusel" class="carousel carousel-dark slide" >
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="container">
+            <img class="testimonio-imagen rounded-circle" src="images/Lihuel.jpg" alt="Lihuel">
+            <p class="testimonio-texto">"La perseverancia se vió reflejada en tu trabajo. Tenés un gran futuro por delante."</p>
+            <div class="testimonio-info">
+              <p class="cliente">Lihuel Landoni</p>
+              <p class="cargo">Instructor . Talento Tech</p>
+            </div>
+          </div>
+        </div>
+    <div class="carousel-item">
+          <div class="container">
+            <img class="testimonio-imagen rounded-circle" src="images/KEV HERO.png" alt="Foto del jefe">
+            <p class="testimonio-texto">"Sé que no debería dar mi propio testimonio, pero
+            tengo mucho potencial y creo en mi."</p>
+            <div class="testimonio-info">
+              <p class="cliente">Kevin</p>
+              <p class="cargo">Game dev | Programador Web Fullstack Junior</p>
+            </div>
+          </div>
+        </div>  
+
+        <div class="carousel-item">
+          <div class="container">
+            <img class="testimonio-imagen rounded-circle" src="images/Joaco.jpg" alt="Foto de Joaco">
+            <p class="testimonio-texto">"Kevin es alguien que consigue todo lo que se propone. Sé que va a llegar lejos."</p>
+            <div class="testimonio-info">
+              <p class="cliente">Joaquín</p>
+              <p class="cargo">Socio</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="container">
+            <img class="testimonio-imagen rounded-circle" src="images/olga.jpg" alt="Foto de Olguita">
+            <p class="testimonio-texto">"Tu perserverancia y tenacidad harán que logres todo lo que te propongas."</p>
+            <div class="testimonio-info">
+              <p class="cliente">Abuela Olga</p>
+              <p class="cargo">Enfermera</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+
+  </section>
+
+  <!--Sección de contacto-->
+  <section id="contacto" class="contacto seccion-oscura">
+    <div class="container">
+      <div class="container text-center rectangulo d-flex justify-content-evenly">
+        <div class="row">
+          <div class="col-12 col-md-4 seccion-titulo">
+            ¡Hablemos!
+          </div>
+          <div class="col-12 col-md-4 descripcion">
+            Contáctame para iniciar tu proyecto de desarrollo web y haré que tu visión se vuelva realidad
+          </div>
+          <div class="col-12 col-md-4">
+            <a href="mailto:kevinbreglia41@gmail.com">
+              <button type="button">
+                Contacto
+                <i class="bi bi-envelope-check-fill"></i>
+
+              </button>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!--Footer-->
+  <footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center">
+    <img class="footer-logo" src="images/logo port blanco.png" alt="Logo del Portafolio">
+    <p class="footer-texto text-center">Aprendo y creo todos los días. <br>Creemos un proyecto juntos. </p>
+    <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center">
+      <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-twitter-x"></i>
+      </a>
+      <a href="https://github.com/kevinbreglia" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/kevin-breglia-de-titto-4a5b3a1a3/
+      " target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-linkedin"></i>
+      </a>
+      <a href="https://www.instagram.com/kevinbreglia/" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-instagram"></i>
+      </a>
+      <a href="mailto:kevinbreglia41@gmail.com" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-envelope"></i>
+      </a>
+    </div>
+    <div class="derechos-de-autor">Creado por Kevin Breglia (2025) &#169; </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
